@@ -1,0 +1,80 @@
+export const mainTheme = {
+  token: {
+    fontFamily: "Outfit, sans-serif",
+  },
+  components: {
+    Menu: {
+      iconSize: 24,
+      itemActiveBg: "#F9FAFB",
+      itemActiveColor: "#022940",
+      itemHoverColor: "#F9FAFB",
+      itemColor: "#F9FAFB",
+      itemSelectedBg: "#F9FAFB",
+      itemSelectedColor: "#022940",
+      fontSize: 18,
+      iconColor: "#F9FAFB",
+      subMenuItemBg: "#F9FAFB11",
+    },
+    Form: {
+      colorError: "#F5382C",
+    },
+    Input: {
+      colorTextPlaceholder: "#667085",
+      colorIcon: "#022940",
+    },
+    Checkbox: {
+      colorPrimary: "#022940",
+      colorPrimaryHover: "#022940",
+    },
+    Select: {
+      colorBgContainer: "rgba(0,0,0,0)",
+      fontSize: 20,
+      optionSelectedColor: "#F9FAFB",
+      optionSelectedBg: "#022940",
+      optionActiveColor: "#F9FAFB",
+      colorBorder: "#022940",
+      colorBgElevated: "#F9FAFB",
+      selectorBg: "#F9FAFB",
+      colorText: "#022940",
+      colorTextPlaceholder: "#022940",
+
+      zIndexPopup: 990,
+    },
+    DatePicker: {
+      fontSize: 20,
+      colorBorder: "#022940",
+      colorTextPlaceholder: "#022940",
+    },
+    Upload: {
+      colorFillAlter: "rgba(0,0,0,0)",
+      colorBorder: "#022940",
+      colorBorderHover: "#022940",
+      colorText: "#022940",
+    },
+    Table: {
+      headerBorderRadius: 0,
+      headerBg: "#022940",
+      headerFilterHoverBg: "#F9FAFB88",
+      headerSortActiveBg: "#022940CC",
+      headerSortHoverBg: "#022940AA",
+      colorBgContainer: "#F9FAFB",
+      colorText: "#000000",
+      borderColor: "#022940",
+      headerColor: "#F9FAFB",
+      fontSize: 18,
+      footerColor: "#F9FAFB",
+      colorIcon: "#F9FAFB",
+      colorIconHover: "#F9FAFB",
+      colorLinkActive: "#F9FAFB",
+      headerSplitColor: "#F9FAFB",
+    },
+    Pagination: {
+      itemActiveBg: "#022940",
+      colorPrimary: "#F9FAFB",
+      colorPrimaryHover: "#F9FAFB",
+    },
+    Steps: {
+      colorPrimary: "#022940",
+    },
+  },
+};
